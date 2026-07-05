@@ -1,0 +1,70 @@
+{
+  "count": 8,
+  "note": "ข้อมูลสำรองสำหรับห้องเรียน ใช้เมื่อเรียก OpenFoodFacts ไม่สำเร็จ (โครงเดียวกับ response จริง)",
+  "products": [
+    {
+      "code": "3017624010701",
+      "product_name": "Nutella",
+      "brands": "Ferrero",
+      "image_front_url": "",
+      "ingredients_text": "Sugar, palm oil, hazelnuts 13%, skimmed milk powder 8.7%, fat-reduced cocoa 7.4%, emulsifier: lecithins (soya), vanillin",
+      "nutriscore_grade": "e"
+    },
+    {
+      "code": "5000159484695",
+      "product_name": "Snickers",
+      "brands": "Mars",
+      "image_front_url": "",
+      "ingredients_text": "Milk chocolate (sugar, cocoa butter, cocoa mass, skimmed milk powder, lactose, milk fat, emulsifier soya lecithin), peanuts, glucose syrup, sugar, palm fat, salt",
+      "nutriscore_grade": "e"
+    },
+    {
+      "code": "7622210449283",
+      "product_name": "Oreo Original",
+      "brands": "Mondelez",
+      "image_front_url": "",
+      "ingredients_text": "Wheat flour, sugar, palm oil, fat-reduced cocoa powder 4.6%, wheat starch, glucose-fructose syrup, raising agents, salt, emulsifiers (soya lecithin, sunflower lecithin), flavouring (vanillin)",
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "8850329112224",
+      "product_name": "Jasmine Rice",
+      "brands": "Golden Phoenix",
+      "image_front_url": "",
+      "ingredients_text": "Thai hom mali jasmine rice 100%",
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "8850987101014",
+      "product_name": "Instant Noodles Tom Yum Shrimp",
+      "brands": "MAMA",
+      "image_front_url": "",
+      "ingredients_text": "Wheat flour, palm oil, salt, sugar, seasoning powder (chili, lemongrass, kaffir lime leaves, galangal), monosodium glutamate, acidity regulator",
+      "nutriscore_grade": "d"
+    },
+    {
+      "code": "5411188112709",
+      "product_name": "Greek Style Yogurt Natural",
+      "brands": "Alpro",
+      "image_front_url": "",
+      "ingredients_text": "Water, hulled soya beans 12.2%, sugar, tri-calcium citrate, stabiliser (pectins), acidity regulators, natural flavouring, sea salt, antioxidants, vitamins B12 and D2, live cultures",
+      "nutriscore_grade": "b"
+    },
+    {
+      "code": "3168930010265",
+      "product_name": "Muesli Fruits",
+      "brands": "Bjorg",
+      "image_front_url": "",
+      "ingredients_text": "Cereal flakes 63% (oat, wheat, barley), raisins 12%, dried apple 6%, sunflower seeds, dried apricot 4%, dried fig 4%, hazelnuts",
+      "nutriscore_grade": "a"
+    },
+    {
+      "code": "5449000000996",
+      "product_name": "Coca-Cola",
+      "brands": "Coca-Cola",
+      "image_front_url": "",
+      "ingredients_text": "Carbonated water, sugar, colour (caramel E150d), phosphoric acid, natural flavourings including caffeine",
+      "nutriscore_grade": "e"
+    }
+  ]
+}

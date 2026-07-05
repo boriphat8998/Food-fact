@@ -1,0 +1,210 @@
+/* ===== โทนสีชุดอบรม: กรม / ฟ้า / แดง ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', 'Leelawadee UI', 'Noto Sans Thai', sans-serif;
+  background: #F8FAFC;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+.container { max-width: 1000px; margin: 0 auto; padding: 0 1.2rem; }
+
+/* ===== header / footer ===== */
+.site-header {
+  background: #EC4899;
+  color: #fff;
+  padding: 1.4rem 0;
+  border-bottom: 4px solid #F472B6;
+}
+.site-title { font-size: 1.5rem; }
+.site-sub { font-size: 0.9rem; opacity: 0.85; }
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid #E2E8F0;
+  color: #64748B;
+  font-size: 0.85rem;
+}
+
+/* ===== search + autocomplete ===== */
+.search-box { position: relative; margin: 1.6rem 0 1rem; }
+.search-row { display: flex; gap: 0.6rem; }
+
+.search-input {
+  flex: 1;
+  font-size: 1.05rem;
+  font-family: inherit;
+  padding: 0.75rem 1rem;
+  border: 2px solid #CBD5E1;
+  border-radius: 10px;
+  background: #fff;
+}
+.search-input:focus {
+  outline: none;
+  border-color: #F472B6;
+  box-shadow: 0 0 0 3px rgba(244, 114, 182, 0.2);
+}
+
+.search-btn {
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #EC4899;
+  border: none;
+  border-radius: 10px;
+  padding: 0 1.6rem;
+  cursor: pointer;
+}
+.search-btn:hover { background: #F472B6; }
+
+.suggest-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 96px; /* ไม่ทับปุ่มค้นหา */
+  background: #fff;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+  list-style: none;
+  overflow: hidden;
+  z-index: 10;
+}
+.suggest-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 0.98rem;
+  font-family: inherit;
+  padding: 0.55rem 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1E293B;
+}
+.suggest-item:hover { background: #EAF2FB; color: #1E3A8A; }
+
+/* ===== status ===== */
+.status { margin: 0.8rem 0; color: #64748B; }
+.status strong { color: #1E3A8A; }
+.status-warn {
+  color: #DC2626;
+  background: #FEF2F2;
+  border-left: 4px solid #DC2626;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+}
+
+/* ===== cards ===== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.2rem;
+}
+
+.food-card {
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.food-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.grade-bar {
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 0.3rem;
+  letter-spacing: 0.02em;
+}
+
+.food-img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background: #F1F5F9;
+}
+.food-img-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94A3B8;
+  font-size: 0.9rem;
+}
+
+.food-body { padding: 0.9rem 1rem 1.1rem; }
+.food-name { font-size: 1.02rem; color: #1E3A8A; margin-bottom: 0.15rem; }
+.food-brand { font-size: 0.85rem; color: #64748B; margin-bottom: 0.5rem; }
+
+.food-ingredients {
+  font-size: 0.85rem;
+  color: #334155;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ===== modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2,6,23,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+  padding: 1rem;
+}
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(2,6,23,0.3);
+  position: relative;
+  overflow: hidden;
+}
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: none;
+  background: transparent;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.modal-body {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem;
+}
+.modal-img {
+  width: 320px;
+  height: 320px;
+  object-fit: contain;
+  background: #F1F5F9;
+  border-radius: 8px;
+}
+.modal-img-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94A3B8;
+}
+.modal-info { padding: 0.4rem 0; }
+.modal-info h2 { margin-bottom: 0.25rem; color: #1E3A8A; }
+.modal-info .muted { color: #64748B; margin-bottom: 0.5rem; }
+.modal-info h3 { margin-top: 0.8rem; margin-bottom: 0.25rem; }
+
